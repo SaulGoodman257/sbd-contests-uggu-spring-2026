@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "allows": [
+    {"from": "tcb_controller", "to": "other_ai", "func": "suggest_regime"},
+    {"from": "tcb_controller", "to": "tcb_audit", "func": "append_event"}
+  ]
+}
